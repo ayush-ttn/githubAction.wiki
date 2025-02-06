@@ -1,0 +1,1 @@
+A basic example of an [iOS yml file](https://github.com/actions/starter-workflows/blob/main/ci/ios.yml) is provided by GitHub starter repo.
